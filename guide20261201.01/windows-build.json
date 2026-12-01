@@ -1,0 +1,17 @@
+﻿{
+    "Version":  "1.1.2",
+    "WorkDir":  "D:\\dnf-work\\build\\pm-src",
+    "DeployDir":  "D:\\dnf-work\\测试部署\\游戏客户端",
+    "ZipDir":  "D:\\dnf-work\\src",
+    "RepoOwner":  "Cec1c",
+    "DotNet":  "D:\\dnf-work\\tools\\dotnet8\\dotnet.exe",
+    "Source":  "D:\\dnf-work\\build\\pm-src\\PurpleMagic-main",
+    "QQBinding":  true,
+    "PlayersHost":  "192.168.200.130",
+    "Mode":  "ip",
+    "Output":  "dist\\192.168.200.130",
+    "AntiCheat":  false,
+    "GmHost":  "192.168.200.130",
+    "Flutter":  "D:\\dnf-work\\tools\\flutter\\bin\\flutter.bat",
+    "Address":  "192.168.200.130"
+}
